@@ -1,5 +1,3 @@
-# How to get Kippo listening on port 22
-
 # Making kippo reachable through port 22
 
 ## Port forwarding

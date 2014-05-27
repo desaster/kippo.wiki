@@ -1,7 +1,5 @@
 # Running Kippo on Linux
 
-# Running Kippo on Linux
-
 ## Debian GNU/Linux 5.0
 
 I've tested Kippo on a Debian, and the installation is quite easy. Running `aptitude install python-twisted` should automatically install all needed dependencies, and everything should just work.

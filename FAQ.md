@@ -1,7 +1,5 @@
 # Frequently Asked Questions
 
-# Frequently Asked Questions
-
 ## What is the root password and how can I change it?
 
 In version 0.4, Kippo accepts both "root" and "123456" as the root passwords. This can be 

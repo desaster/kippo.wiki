@@ -1,7 +1,5 @@
 # Running Kippo on Windows
 
-# Running Kippo on Windows operating systems
-
 Note that this has only been tested on Windows 7 far, but...
 
 ## What is needed?

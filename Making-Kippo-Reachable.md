@@ -2,7 +2,9 @@
 
 ## Port forwarding
 
-Done by your router or locally with iptables. Might write details here later.
+You can use iptables:
+`sudo iptables -t nat -A PREROUTING -p tcp --dport 22 -j REDIRECT --to-port 2222
+`
 
 ## Running on port 22
 

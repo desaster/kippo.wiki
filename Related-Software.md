@@ -6,6 +6,12 @@ Kippo can benefit from various external tools for statistics, management, etc. I
 
 I know there's more than what's listed here. Let me know so I can link to you!
 
+## Michel Oosterhof's repository
+
+Many new features and improvements to kippo
+
+http://www.micheloosterhof.com/kippo-modifications/
+
 ## carniwwwhore
 
 Web based statistics by common (on his xmpp backend):

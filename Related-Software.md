@@ -47,3 +47,7 @@ https://github.com/jedie/django-kippo
 An interactive utility for modifying fs.pickle, awaiting to be merged into svn
 
 http://pastebin.com/SwhvR8xM
+
+## kojoney2
+
+https://github.com/madirish/kojoney2

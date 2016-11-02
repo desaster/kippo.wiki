@@ -30,7 +30,7 @@ For more information on virtualenv, see https://pypi.python.org/pypi/virtualenv/
 
 ### 3. Install the required python packages
 
-`(env)$ pip install twisted`
+`(env)$ pip install twisted==15.1.0`
 
 `(env)$ pip install pyasn1`
 

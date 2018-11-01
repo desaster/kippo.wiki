@@ -32,6 +32,8 @@ For more information on virtualenv, see https://pypi.python.org/pypi/virtualenv/
 
 `(env)$ pip install twisted==15.1.0`
 
+[*15.1.0 is the last twisted version that kippo works with*](https://github.com/desaster/kippo/issues/191)
+
 `(env)$ pip install pyasn1`
 
 `(env)$ pip install pycrypto`
